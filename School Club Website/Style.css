@@ -1,0 +1,22 @@
+body {
+    background-color: #f9f9f9;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #ff5a4f;
+}
+
+.club-card {
+    text-align: center;
+    border: 2px solid #ff5a4f;
+    border-radius:8px;
+    padding:20px;
+    margin:20px;
+    background-color:#fff8e1;
+}
+.club-card h3 {
+    color:#ff5a43
+}
